@@ -130,7 +130,7 @@ This section outlines how to build the IntelliJ Community Edition IDEA such that
     $ git checkout 162.2228.14
     ```
     Documentation for IntelliJ download: http://www.jetbrains.org/pages/viewpage.action?pageId=983225
-5.Retrieve plugins
+5. Retrieve plugins
     ```
     $ cd idea
     $ ./getPlugins.sh
