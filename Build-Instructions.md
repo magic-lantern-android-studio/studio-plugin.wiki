@@ -76,7 +76,7 @@ For release tag studio-2.3, use
 
 In IntelliJ, open the Android Studio project by choosing Open Project and selecting the folder "tools/idea/" under the studio-2.3 directory.
 
-    You may get a message indicating a limitation with Inotify. Use these instructions to remove this error condition
+    @You may get a message indicating a limitation with Inotify. Use these instructions to remove this error condition
 
-    https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
+    https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit@
 
