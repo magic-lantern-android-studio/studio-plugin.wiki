@@ -55,3 +55,28 @@ Configure IntelliJ for platform SDKs.
 ### Add JDK 1.8
 
 TBD
+
+## Download Android Studio Source
+
+Follow instructions at http://tools.android.com/build.
+
+    $ mkdir studio-master-dev
+    $ cd studio-master-dev
+    $ repo init -u https://android.googlesource.com/platform/manifest -b studio-master-dev
+    $ repo sync
+
+For release tag studio-2.3, use
+
+    $ mkdir studio-2.3
+    $ cd studio-2.3
+    $ repo init -u https://android.googlesource.com/platform/manifest -b studio-2.3
+    $ repo sync
+
+## Open Android Studio Project
+
+In IntelliJ, open the Android Studio project by choosing Open Project and selecting the folder "tools/idea/" under the studio-2.3 directory.
+
+    You may get a message indicating a limitation with Inotify. Use these instructions to remove this error condition
+
+    https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
+
