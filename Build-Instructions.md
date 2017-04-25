@@ -140,12 +140,12 @@ This section outlines how to build the IntelliJ Community Edition IDEA such that
     $ git checkout 162.2228.14
     ```
     Make sure that the android and android/tools-base projects reference the same version as the idea project (162.2228.14)
-6. Open project
+6. Open project<br>
 Use IntelliJ Community Edition 2016.3.4 to open idea project (just navigate to "idea" directory that was used to clone the source).
-7. Fix Kotlin plugin issue: Change the Kotlin version requirements.
+7. Fix Kotlin plugin issue: Change the Kotlin version requirements.<br>
 Use File->Settings->"Build, Execution, Deployment"->"Required Plugins" to show the list of project plugins. Double-click on the Kotlin plugin to bring up dialog panel  for setting the version. In the "Maximum version" field, change to "1.1.1-release-IJ2016.3-1".  Select "Ok". Then select "OK" again to apply the changes.
-8. Fix apple.awt.CImage issue (see https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000002144-Unable-to-build-community-eddition-master-branch):
-9. Disable 'Use compiler from module target JDK' option in File->Settings->"Build, Execution, Deployment"->Compiler->"Java Compiler".
+8. Fix apple.awt.CImage issue (see https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000002144-Unable-to-build-community-eddition-master-branch).
+9. Disable 'Use compiler from module target JDK' option in File->Settings->"Build, Execution, Deployment"->Compiler->"Java Compiler".<br>
 From main menu, select "Build->Rebuild Project"
 
 ## Run New IntelliJ IDEA
