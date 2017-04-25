@@ -42,9 +42,9 @@ Configure IntelliJ for platform SDKs.
 
 * For Ubuntu, downlaod JDK 1.6 from http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html; select version jdk1.6.0_45.
 
-    chmod +x jdk-6u45-linux-x64.bin
-    ./jdk-6u45-linux-x64.bin
-    mv jdk1.6.0_45 /opt/java/jdk1.6.0_45
+** chmod +x jdk-6u45-linux-x64.bin
+** ./jdk-6u45-linux-x64.bin
+** mv jdk1.6.0_45 /opt/java/jdk1.6.0_45
 
 * In IntelliJ, open "File→Project Structure..."; this brings up "Project Structure" dialog panel. Select "SDKs" under "Platform Settings" located on the left-hand side of the dialog panel.
 * Select green "+" in upper left-hand corner to add a new SDK. Select "JDK" from "Add New SDK" drop down menu. Navigate to home of JDK in file browser and select it (i.e. /opt/java/jdk1.6.0_45).
