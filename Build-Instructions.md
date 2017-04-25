@@ -21,7 +21,7 @@ Do not forget to add _~/bin_ permanently to your **PATH** environment variable.
 
 ## Set up IntelliJ for developing Android Studio
 
-Download IJ Community Edition from https://www.jetbrains.com/idea/#chooseYourEdition
+Download IntelliJ Community Edition from https://www.jetbrains.com/idea/#chooseYourEdition
 
 ### Expand Package
 
