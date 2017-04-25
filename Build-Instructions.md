@@ -110,18 +110,18 @@ Android Studio will launch and bring up the "Android Studio Setup Wizard". Selec
 This section outlines how to build the IntelliJ Community Edition IDEA such that it matches plugin development for studio-2.3.
 
 1. In the studio-2.3 directory, determine where the AndroidStudioApplicationInfo.xml file is so you can extract the build number.
-```
-$ find . -name AndroidStudioApplicationInfo.xml
-```
+    ```
+    $ find . -name AndroidStudioApplicationInfo.xml
+    ```
 2. Open the AndroidStudioApplicationInfo.xml file
-```
-$ less \`find . -name AndroidStudioApplicationInfo.xml\`
-```
+    ```
+    $ less \`find . -name AndroidStudioApplicationInfo.xml\`
+    ```
 3. Determine branch from AndroidStudioApplicationInfo.xml. Look for an entry like
-```
-<build number="__BUILD_NUMBER__" date="__BUILD_DATE__" apiVersion="141.178"/>
-```
-Version appears to be AI-162.2228.14, for studio-2.3
+    ```
+    <build number="__BUILD_NUMBER__" date="__BUILD_DATE__" apiVersion="141.178"/>
+    ```
+    Version appears to be AI-162.2228.14, for studio-2.3
 4. Retrieve IntelliJ source (on Github: https://github.com/JetBrains/intellij-community)
 ```
 $ git clone git://git.jetbrains.org/idea/community.git idea
