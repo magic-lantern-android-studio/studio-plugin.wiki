@@ -1,5 +1,25 @@
 This page provides build instructions for the Magic Lantern Android Studio plugin, **studio-plugin**.
 
+Table of Contents
+=================
+
+- [Build Instructions for Android Studio](#build-instructions-for-android-studio)
+  * [Dependencies](#dependencies)
+  * [Install Google "repo"](#install-google--repo-)
+  * [Set up IntelliJ for developing Android Studio](#set-up-intellij-for-developing-android-studio)
+    + [Expand Package](#expand-package)
+    + [Install Package](#install-package)
+    + [Run IntelliJ](#run-intellij)
+    + [Configure IntelliJ for platform SDKs.](#configure-intellij-for-platform-sdks)
+      - [Add JDK 1.6](#add-jdk-16)
+      - [Add JDK 1.8](#add-jdk-18)
+    + [Download Android Studio Source](#download-android-studio-source)
+    + [Open Android Studio Project](#open-android-studio-project)
+    + [Run New Android Studio](#run-new-android-studio)
+- [How to target version studio-2.3](#how-to-target-version-studio-23)
+  * [Run New IntelliJ IDEA](#run-new-intellij-idea)
+    + [Add Java SDKs](#add-java-sdks)
+
 # Build Instructions for Android Studio
 
 These instructions may be used for building Android Studio using the IntelliJ Community Edition IDEA using the Ubuntu 14.04 LTS 64-bit host development platform.
