@@ -42,11 +42,13 @@ $ ./idea.sh
 
 Follow dialog panels presented while running "idea.sh" script. This will install version 2016.3.4 of the IntelliJ IDEA.
 
-## Run IntelliJ
+### Run IntelliJ
 
-Configure IntelliJ for platform SDKs.
+TBD
 
-### Add JDK 1.6
+### Configure IntelliJ for platform SDKs.
+
+#### Add JDK 1.6
 
 * For Ubuntu, downlaod JDK 1.6 from http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html; select version jdk1.6.0_45.
 * Install JDK 1.6
@@ -62,11 +64,11 @@ $ mv jdk1.6.0_45 /opt/java/jdk1.6.0_45
 * Add tools.jar from your JDK to the IDEA jdk's classpath. (located in /opt/java/jdk1.6.0_45/lib/tools.jar).
 * Rename new SDK from "1.6" to "IDEA jdk".
 
-### Add JDK 1.8
+#### Add JDK 1.8
 
 TBD
 
-## Download Android Studio Source
+### Download Android Studio Source
 
 Follow instructions at http://tools.android.com/build.
 
@@ -86,10 +88,19 @@ $ repo init -u https://android.googlesource.com/platform/manifest -b studio-2.3
 $ repo sync
 ```
 
-## Open Android Studio Project
+### Open Android Studio Project
 
 In IntelliJ, open the Android Studio project by choosing Open Project and selecting the folder "tools/idea/" under the studio-2.3 directory.
 
 > You may get a message indicating a limitation with Inotify. Use these instructions to remove this error condition
 > https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
 
+### Run New Android Studio
+
+To run the newly built Android Studio, select "Run 'Android Studio'" from the main Run menu.
+
+When the "Complete Installation" dialog panel pops up, check the "I do not have a previous version of Studio or I do not want to import my settings" selection.
+
+Android Studio will launch and bring up the "Android Studio Setup Wizard". Select "Next". Select "Standard" for "Install Type". Select "Next" in "Verify Settings". Select "Finish". Components will be downloaded (but where???). Select "Finish" from "Downloading Components".
+
+"Welcome to Android Studio" dialog pops up. Use "Start a new Android Studio project" to begin.
