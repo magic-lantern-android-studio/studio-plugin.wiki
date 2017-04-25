@@ -104,3 +104,54 @@ When the "Complete Installation" dialog panel pops up, check the "I do not have 
 Android Studio will launch and bring up the "Android Studio Setup Wizard". Select "Next". Select "Standard" for "Install Type". Select "Next" in "Verify Settings". Select "Finish". Components will be downloaded (but where???). Select "Finish" from "Downloading Components".
 
 "Welcome to Android Studio" dialog pops up. Use "Start a new Android Studio project" to begin.
+
+# How to target version studio-2.3
+
+This section outlines how to build the IntelliJ Community Edition IDEA such that it matches plugin development for studio-2.3.
+
+1. In the studio-2.3 directory, determine where the AndroidStudioApplicationInfo.xml file is so you can extract the build number.
+```
+$ find . -name AndroidStudioApplicationInfo.xml
+```
+2. Open the AndroidStudioApplicationInfo.xml file
+```
+$ less \`find . -name AndroidStudioApplicationInfo.xml\`
+```
+3. Determine branch from AndroidStudioApplicationInfo.xml. Look for an entry like
+```
+<build number="__BUILD_NUMBER__" date="__BUILD_DATE__" apiVersion="141.178"/>
+```
+Version appears to be AI-162.2228.14, for studio-2.3
+4. Retrieve IntelliJ source (on Github: https://github.com/JetBrains/intellij-community)
+```
+$ git clone git://git.jetbrains.org/idea/community.git idea
+$ cd idea
+$ git branch -a # Should show remotes/origin/162.2228.14
+$ git checkout 162.2228.14
+```
+Documentation for IntelliJ download: http://www.jetbrains.org/pages/viewpage.action?pageId=983225
+5.Retrieve plugins
+```
+$ cd idea
+$ ./getPlugins.sh
+$ cd android
+$ git checkout 162.2228.14
+$ cd tools-base
+$ git checkout 162.2228.14
+```
+Make sure that the android and android/tools-base projects reference the same version as the idea project (162.2228.14)
+6. Open project
+Use IntelliJ Community Edition 2016.3.4 to open idea project (just navigate to "idea" directory that was used to clone the source).
+7. Fix Kotlin plugin issue: Change the Kotlin version requirements.
+Use File->Settings->"Build, Execution, Deployment"->"Required Plugins" to show the list of project plugins. Double-click on the Kotlin plugin to bring up dialog panel  for setting the version. In the "Maximum version" field, change to "1.1.1-release-IJ2016.3-1".  Select "Ok". Then select "OK" again to apply the changes.
+8. Fix apple.awt.CImage issue (see https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000002144-Unable-to-build-community-eddition-master-branch):
+9. Disable 'Use compiler from module target JDK' option in File->Settings->"Build, Execution, Deployment"->Compiler->"Java Compiler".
+From main menu, select "Build->Rebuild Project"
+
+## Run New IntelliJ IDEA
+To run the newly built IDEA, select "Run IDEA'" from the main Run menu.
+
+### Add Java SDKs
+TBD - describe how to add JDK 1.6
+TBD - describe how to add JDK 1.8
+TBD - describe how to add "IDE jdk"
