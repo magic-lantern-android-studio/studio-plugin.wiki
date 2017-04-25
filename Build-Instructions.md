@@ -6,7 +6,9 @@ These instructions may be used for building Android Studio using the IntelliJ Co
 
 ## Dependencies
 
-    $ sudo apt-get install git
+```
+$ sudo apt-get install git
+```
 
 ## Install Google "repo"
 
