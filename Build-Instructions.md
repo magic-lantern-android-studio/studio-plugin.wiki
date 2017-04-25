@@ -1,7 +1,6 @@
 This page provides build instructions for the Magic Lantern Android Studio plugin, **studio-plugin**.
 
-##### Table of Contents  
-[Headers](#headers)  
+<!-- toc --> 
 
 # Build Instructions for Android Studio
 
