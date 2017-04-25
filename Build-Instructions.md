@@ -14,10 +14,12 @@ $ sudo apt-get install git
 
 To install the Google repo tool, do the following:
 
-    $ mkdir ~/bin
-    $ curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
-    $ chmod a+x ~/bin/repo
-    $ export PATH=~/bin:$PATH
+```
+$ mkdir ~/bin
+$ curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
+$ chmod a+x ~/bin/repo
+$ export PATH=~/bin:$PATH
+```
 
 Do not forget to add _~/bin_ permanently to your **PATH** environment variable.
 
@@ -27,12 +29,16 @@ Download IntelliJ Community Edition from https://www.jetbrains.com/idea/#chooseY
 
 ### Expand Package
 
-    $ tar -xvzf ideaIC-2016.3.4-no-jdk.tar.gz
+```
+$ tar -xvzf ideaIC-2016.3.4-no-jdk.tar.gz
+```
 
 ### Install Package
 
-    $ cd idea-IC-163.12024.16
-    $ ./idea.sh
+```
+$ cd idea-IC-163.12024.16
+$ ./idea.sh
+```
 
 Follow dialog panels presented while running "idea.sh" script. This will install version 2016.3.4 of the IntelliJ IDEA.
 
@@ -45,9 +51,11 @@ Configure IntelliJ for platform SDKs.
 * For Ubuntu, downlaod JDK 1.6 from http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html; select version jdk1.6.0_45.
 * Install JDK 1.6
 
-        $ chmod +x jdk-6u45-linux-x64.bin
-        $ ./jdk-6u45-linux-x64.bin
-        $ mv jdk1.6.0_45 /opt/java/jdk1.6.0_45
+```
+$ chmod +x jdk-6u45-linux-x64.bin
+$ ./jdk-6u45-linux-x64.bin
+$ mv jdk1.6.0_45 /opt/java/jdk1.6.0_45
+```
 
 * In IntelliJ, open "File→Project Structure..."; this brings up "Project Structure" dialog panel. Select "SDKs" under "Platform Settings" located on the left-hand side of the dialog panel.
 * Select green "+" in upper left-hand corner to add a new SDK. Select "JDK" from "Add New SDK" drop down menu. Navigate to home of JDK in file browser and select it (i.e. /opt/java/jdk1.6.0_45).
@@ -62,17 +70,21 @@ TBD
 
 Follow instructions at http://tools.android.com/build.
 
-    $ mkdir studio-master-dev
-    $ cd studio-master-dev
-    $ repo init -u https://android.googlesource.com/platform/manifest -b studio-master-dev
-    $ repo sync
+```
+$ mkdir studio-master-dev
+$ cd studio-master-dev
+$ repo init -u https://android.googlesource.com/platform/manifest -b studio-master-dev
+$ repo sync
+```
 
 For release tag studio-2.3, use
 
-    $ mkdir studio-2.3
-    $ cd studio-2.3
-    $ repo init -u https://android.googlesource.com/platform/manifest -b studio-2.3
-    $ repo sync
+```
+$ mkdir studio-2.3
+$ cd studio-2.3
+$ repo init -u https://android.googlesource.com/platform/manifest -b studio-2.3
+$ repo sync
+```
 
 ## Open Android Studio Project
 
