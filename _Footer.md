@@ -1,1 +1,1 @@
-Visit Wizzer Works at http://www.wizzerworks.com.
+Copyright (c) 2019 Wizzer Works All rights reserved.
