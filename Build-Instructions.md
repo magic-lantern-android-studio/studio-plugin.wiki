@@ -1,4 +1,4 @@
-This page provides build instructions for the Magic Lantern Android Studio plugin, **studio-plugin**.
+This page provides build instructions for the Magic Lantern Android Studio plugin, **studio-plugin**. Version 3.4.2 of the Android Studio is the platform we'll be using.
 
 Table of Contents
 =================
@@ -49,12 +49,12 @@ Do not forget to add _~/bin_ permanently to your **PATH** environment variable.
 
 ## Set up IntelliJ for developing Android Studio
 
-Download IntelliJ Community Edition from https://www.jetbrains.com/idea/#chooseYourEdition
+Download IntelliJ Community Edition from https://www.jetbrains.com/idea/#chooseYourEdition. The version of IntelliJ CE should be 2018.3.6.
 
 ### Expand Package
 
 ```
-$ tar -xvzf ideaIC-2016.3.4-no-jdk.tar.gz
+$ tar -xvzf ideaIC-2018.3.6-no-jdk.tar.gz
 ```
 
 ### Install Package
