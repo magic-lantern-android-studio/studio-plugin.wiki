@@ -6,7 +6,7 @@ Table of Contents
 - [Build Instructions for Android Studio](#build-instructions-for-android-studio)
   * [Dependencies](#dependencies)
     + [Install Git](#install-git)
-    + [Install Google "repo"](#install-google--repo-)
+    + [Install Google "repo"](#install-google-repo)
   * [Set up IntelliJ for developing Android Studio](#set-up-intellij-for-developing-android-studio)
     + [Expand Package](#expand-package)
     + [Install Package](#install-package)
