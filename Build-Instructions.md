@@ -105,12 +105,12 @@ $ repo init -u https://android.googlesource.com/platform/manifest -b studio-mast
 $ repo sync
 ```
 
-Android Studio 3.4.2 is based on the tagged source code, **studio-3.4**. For release tag studio-3.4, use
+Android Studio 3.4.2 is based on the tagged source code, **studio-3.4.0**. For release tag studio-3.4.0, use
 
 ```
 $ mkdir studio-3.4
 $ cd studio-3.4
-$ repo init -u https://android.googlesource.com/platform/manifest -b studio-3.4
+$ repo init -u https://android.googlesource.com/platform/manifest -b studio-3.4.0
 $ repo sync
 ```
 
