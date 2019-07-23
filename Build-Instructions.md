@@ -17,7 +17,7 @@ Table of Contents
     + [Download Android Studio Source](#download-android-studio-source)
     + [Open Android Studio Project](#open-android-studio-project)
     + [Run New Android Studio](#run-new-android-studio)
-- [How to target version studio-2.3](#how-to-target-version-studio-23)
+- [How to target version studio-3.4](#how-to-target-version-studio-34)
   * [Run New IntelliJ IDEA](#run-new-intellij-idea)
     + [Add Java SDKs](#add-java-sdks)
 
