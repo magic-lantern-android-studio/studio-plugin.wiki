@@ -4,7 +4,7 @@ Welcome to the Magic Lantern studio-plugin wiki!
 
 # Documentation
 
-Documentation for Magic Lantern can be found in the [Sourceforge project wiki](https://sourceforge.net/p/wz-mle/_list/wiki?source=navbar) as well as on the [Wizzer Works documentation page](http://wizzerworks.com/index.php/magic-lantern/91-projects/magic-lantern/78-magic-lantern-documentation). Java documentation may also be generated from the Magic Lantern runtime engine source.
+Documentation for Magic Lantern can be found in the [mle-documentation wiki](https://github.com/magic-lantern-android-studio/mle-documentation/wiki) as well as on the [Wizzer Works documentation page](http://wizzerworks.com/index.php/magic-lantern/91-projects/magic-lantern/78-magic-lantern-documentation). Java documentation may also be generated from the Magic Lantern runtime engine source.
 
 # Android Studio Plugin Resources
 
