@@ -72,7 +72,7 @@ Follow dialog panels presented while running "idea.sh" script. This will install
 
 Use the _"idea-IC-183.6156.11/bin/idea.sh"_ script to execute the IDE.
 
-### Configure IntelliJ for platform SDKs.
+### Configure IntelliJ for platform SDKs
 
 #### Add JDK 1.6
 
