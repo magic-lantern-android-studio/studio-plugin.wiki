@@ -96,7 +96,7 @@ TBD
 
 ### Download Android Studio Source
 
-Follow instructions at http://tools.android.com/build.
+Follow instructions at https://android.googlesource.com/platform/tools/base/+/studio-master-dev/source.md.
 
 ```
 $ mkdir studio-master-dev
