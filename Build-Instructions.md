@@ -58,6 +58,7 @@ $ tar -xvzf ideaIC-2018.3.6-no-jdk.tar.gz
 ```
 
 ### Install Package
+
 Installation instructions can be found in the _Install-Linux-tar.txt_ file. Essentially,
 
 ```
@@ -69,7 +70,7 @@ Follow dialog panels presented while running "idea.sh" script. This will install
 
 ### Run IntelliJ
 
-Use the _idea-IC-183.6156.11/bin/idea.sh_ script to execute the IDE.
+Use the _"idea-IC-183.6156.11/bin/idea.sh"_ script to execute the IDE.
 
 ### Configure IntelliJ for platform SDKs.
 
