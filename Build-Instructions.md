@@ -5,7 +5,8 @@ Table of Contents
 
 - [Build Instructions for Android Studio](#build-instructions-for-android-studio)
   * [Dependencies](#dependencies)
-  * [Install Google "repo"](#install-google--repo-)
+    + [Install Git](#install-git)
+    + [Install Google "repo"](#install-google--repo-)
   * [Set up IntelliJ for developing Android Studio](#set-up-intellij-for-developing-android-studio)
     + [Expand Package](#expand-package)
     + [Install Package](#install-package)
@@ -33,7 +34,7 @@ The following dependencies are required:
 $ sudo apt-get install git
 ```
 
-## Install Google "repo"
+### Install Google "repo"
 
 To install the Google repo tool, do the following:
 
