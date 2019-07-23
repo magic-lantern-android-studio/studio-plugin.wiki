@@ -108,15 +108,15 @@ $ repo sync
 Android Studio 3.4.2 is based on the tagged source code, **studio-3.4.0**. For release tag studio-3.4.0, use
 
 ```
-$ mkdir studio-3.4
-$ cd studio-3.4
+$ mkdir studio-3.4.0
+$ cd studio-3.4.0
 $ repo init -u https://android.googlesource.com/platform/manifest -b studio-3.4.0
 $ repo sync
 ```
 
 ### Open Android Studio Project
 
-In IntelliJ, open the Android Studio project by choosing Open Project and selecting the folder "tools/idea/" under the studio-3.4 directory.
+In IntelliJ, open the Android Studio project by choosing Open Project and selecting the folder "tools/idea/" under the studio-3.4.0 directory.
 
 > You may get a message indicating a limitation with Inotify. Use these instructions to remove this error condition
 > https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
