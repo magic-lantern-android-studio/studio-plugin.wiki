@@ -105,7 +105,7 @@ $ repo init -u https://android.googlesource.com/platform/manifest -b studio-mast
 $ repo sync
 ```
 
-Android Studio 3.4.2 is based on the tagged source code, studio-3.4. For release tag studio-2.3, use
+Android Studio 3.4.2 is based on the tagged source code, **studio-3.4**. For release tag studio-3.4, use
 
 ```
 $ mkdir studio-3.4
@@ -116,7 +116,7 @@ $ repo sync
 
 ### Open Android Studio Project
 
-In IntelliJ, open the Android Studio project by choosing Open Project and selecting the folder "tools/idea/" under the studio-2.3 directory.
+In IntelliJ, open the Android Studio project by choosing Open Project and selecting the folder "tools/idea/" under the studio-3.4 directory.
 
 > You may get a message indicating a limitation with Inotify. Use these instructions to remove this error condition
 > https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
@@ -131,11 +131,11 @@ Android Studio will launch and bring up the "Android Studio Setup Wizard". Selec
 
 "Welcome to Android Studio" dialog pops up. Use "Start a new Android Studio project" to begin.
 
-# How to target version studio-2.3
+# How to target version studio-3.4
 
-This section outlines how to build the IntelliJ Community Edition IDEA such that it matches plugin development for studio-2.3.
+This section outlines how to build the IntelliJ Community Edition IDEA such that it matches plugin development for studio-3.4.
 
-1. In the studio-2.3 directory, determine where the AndroidStudioApplicationInfo.xml file is so you can extract the build number.
+1. In the studio-3.4 directory, determine where the AndroidStudioApplicationInfo.xml file is so you can extract the build number.
     ```
     $ find . -name AndroidStudioApplicationInfo.xml
     ```
