@@ -74,6 +74,8 @@ Use the _"idea-IC-183.6156.11/bin/idea.sh"_ script to execute the IDE.
 
 ### Configure IntelliJ for platform SDKs
 
+According to [Android Studio Project Site](http://tools.android.com/build/studio), the build requires JDK 1.6.
+
 #### Add JDK 1.6
 
 * For Ubuntu, downlaod JDK 1.6 from http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html; select version jdk1.6.0_45.
