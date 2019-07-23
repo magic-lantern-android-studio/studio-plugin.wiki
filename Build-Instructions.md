@@ -49,7 +49,7 @@ Do not forget to add _~/bin_ permanently to your **PATH** environment variable.
 
 ## Set up IntelliJ for developing Android Studio
 
-Download IntelliJ Community Edition from https://www.jetbrains.com/idea/#chooseYourEdition. The version of IntelliJ CE should be 2018.3.6.
+Download IntelliJ Community Edition from https://www.jetbrains.com/idea/download/other.html. The version of IntelliJ CE should be 2018.3.6.
 
 ### Expand Package
 
@@ -58,17 +58,18 @@ $ tar -xvzf ideaIC-2018.3.6-no-jdk.tar.gz
 ```
 
 ### Install Package
+Installation instructions can be found in the _Install-Linux-tar.txt_ file. Essentially,
 
 ```
-$ cd idea-IC-163.12024.16
+$ cd idea-IC-183.6156.11/bin
 $ ./idea.sh
 ```
 
-Follow dialog panels presented while running "idea.sh" script. This will install version 2016.3.4 of the IntelliJ IDEA.
+Follow dialog panels presented while running "idea.sh" script. This will install version 2018.3.6 of the IntelliJ IDEA.
 
 ### Run IntelliJ
 
-TBD
+Use the _idea-IC-183.6156.11/bin/idea.sh_ script to execute the IDE.
 
 ### Configure IntelliJ for platform SDKs.
 
