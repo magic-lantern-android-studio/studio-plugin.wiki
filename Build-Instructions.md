@@ -50,7 +50,7 @@ Do not forget to add _~/bin_ permanently to your **PATH** environment variable.
 
 ### Install Java JDK 1.6
 
-The Java JDK 1.6 is required for building Android Studio (see below). Use the following links to install the JDK 1.6 for their respective platforms:
+The Java JDK 1.6 is required for building Android Studio ([see below](#configure-intellij-for-platform-sdks)). Use the following links to install the JDK 1.6 for their respective platforms:
 
 * [[JDK 1.6 Ubuntu 14.04 Installation]]
 * [[JDK 1.6 Mac High Sierra Installation]]
