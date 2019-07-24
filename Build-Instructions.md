@@ -7,6 +7,7 @@ Table of Contents
   * [Dependencies](#dependencies)
     + [Install Git](#install-git)
     + [Install Google "repo"](#install-google-repo)
+    + [Install Java JDK 1.6](#install-java-jdk-16)
   * [Set up IntelliJ for developing Android Studio](#set-up-intellij-for-developing-android-studio)
     + [Expand Package](#expand-package)
     + [Install Package](#install-package)
