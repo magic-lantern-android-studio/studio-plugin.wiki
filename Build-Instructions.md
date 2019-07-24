@@ -86,15 +86,7 @@ According to [Android Studio Project Site](http://tools.android.com/build/studio
 
 #### Add JDK 1.6
 
-* For Ubuntu, downlaod JDK 1.6 from http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html; select version jdk1.6.0_45.
-* Install JDK 1.6
-
-    ```
-    $ chmod +x jdk-6u45-linux-x64.bin
-    $ ./jdk-6u45-linux-x64.bin
-    $ mv jdk1.6.0_45 /opt/java/jdk1.6.0_45
-    ```
-
+* Make sure that the Java JDK 1.6 has been installed (see [above instructions](#install-java-jdk-16))
 * In IntelliJ, open "File→Project Structure..."; this brings up "Project Structure" dialog panel. Select "SDKs" under "Platform Settings" located on the left-hand side of the dialog panel.
 * Select green "+" in upper left-hand corner to add a new SDK. Select "JDK" from "Add New SDK" drop down menu. Navigate to home of JDK in file browser and select it (i.e. /opt/java/jdk1.6.0_45).
 * Add tools.jar from your JDK to the IDEA jdk's classpath. (located in /opt/java/jdk1.6.0_45/lib/tools.jar).
