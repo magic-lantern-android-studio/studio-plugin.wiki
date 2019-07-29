@@ -22,4 +22,4 @@ Information on how to write Android Studio (IntelliJ) plugins can be found at ht
 * IntelliJ User: https://www.jetbrains.com/help/idea/2017.1/meet-intellij-idea.html
 * IntelliJ Help:  https://www.jetbrains.com/help/idea/13.0/intellij-idea.html
 * IntelliJ Documentation in Github: https://github.com/JetBrains/intellij-sdk-docs
-* Github Source for IntelliJ CE: https://github.com/JetBrains/intellij-community#getting-intellij-idea-community-edition-source-code 
+* Github Source for IntelliJ CE: https://github.com/JetBrains/intellij-community
