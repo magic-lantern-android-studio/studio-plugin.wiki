@@ -12,6 +12,7 @@ Information on how to write Android Studio (IntelliJ) plugins can be found at ht
 
 ## Resources for creating Android Studio Plugins
 
+* Introduction to Plugin Development: https://www.plugin-dev.com/intellij/general/introduction/
 * Yvonne's Blog: http://yvonne.idescout.com/2015/08/writing-plugins-for-android-studio.html
 * Android Studio Project site: https://android.googlesource.com/platform/tools/base/+/studio-master-dev/source.md (Build Overview)
 * Android Studio Project site: http://tools.android.com/build/studio (Building Android Studio) - for building just the IDE
