@@ -6,6 +6,8 @@ Table of Contents
 - [Before starting](#before-starting)
 - [Get Android Studios source code](#get-android-studios-source-code)
 - [Determine the IDEA branch that Android Studio is using](#determine-the-idea-branch-that-android-studio-is-using)
+- [Download IDEA](#download-idea)
+- [Get IDEA's source code that matches the branch Android Studio uses](#get-ideas-source-code-that-matches-the-branch-android-studio-uses)
 
 # Before starting
 
