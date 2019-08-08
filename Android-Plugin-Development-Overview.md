@@ -8,6 +8,8 @@ Table of Contents
 - [Determine the IDEA branch that Android Studio is using](#determine-the-idea-branch-that-android-studio-is-using)
 - [Download IDEA](#download-idea)
 - [Get IDEA's source code that matches the branch Android Studio uses](#get-ideas-source-code-that-matches-the-branch-android-studio-uses)
+- [Create an IntelliJ IDEA SDK](#create-an-intellij-idea-sdk)
+- [Create your plugin](#create-your-plugin)
 
 # Before starting
 
@@ -44,7 +46,7 @@ You may be able to open an existing "IntelliJ Platform Plugin" project in Androi
 
 Now that you know the IDEA branch that Android Studio uses (see step #2), you can get IDEA's source code. This step is documented [here](http://www.jetbrains.org/pages/viewpage.action?pageId=983225).
 
-# Create an IntelliJ IDEA SDK (with a few additions)
+# Create an IntelliJ IDEA SDK
 
 First follow the [official instructions](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html) to create an IntelliJ IDEA SDK. Please note that this SDK does not contain the Android plugin and some of its dependencies (e.g. the Gradle plugin). If you need to access code from the Android plugin, you'll need to add these dependencies to the SDK:
 
