@@ -1,4 +1,4 @@
-Creating a plugin for [Android Studio](https://developer.android.com/studio) is pretty much the same as [creating a plugin](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html) for [IntelliJ IDEA](https://www.jetbrains.com/idea/),  with a few additional steps.
+Creating a plugin for [Android Studio](https://developer.android.com/studio) is pretty much the same as [creating a plugin](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html) for [IntelliJ IDEA](https://www.jetbrains.com/idea/), with a few additional steps that are documented here.
 
 # Before Starting
 
