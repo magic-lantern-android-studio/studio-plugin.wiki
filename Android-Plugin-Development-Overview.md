@@ -1,10 +1,10 @@
 Creating a plugin for [Android Studio](https://developer.android.com/studio) is pretty much the same as [creating a plugin](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html) for [IntelliJ IDEA](https://www.jetbrains.com/idea/), with a few additional steps that are documented here.
 
-# Before Starting
+# Before starting
 
 Please read the ["Getting Started"](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html) guide to become familiar with IDEA plugin development. Then follow the steps below.
 
-# Get Android Studio's Source Code
+# Get Android Studio's source code
 
 You need [Android Studio's source code](https://android.googlesource.com/platform/tools/base/+/studio-master-dev/source.md) for several reasons. The most important reason is that, by looking into Android Studio's code, you will find out which IDEA git branch Android Studio is using. This branch name will tell you what version of IDEA you need and what branch of IDEA's source to fetch. To ensure that your plugin works well in Android Studio, you must use the same version of IDEA's source code as Android Studio.
 
@@ -34,3 +34,32 @@ You may be able to open an existing "IntelliJ Platform Plugin" project in Androi
 # Get IDEA's source code that matches the branch Android Studio uses
 
 Now that you know the IDEA branch that Android Studio uses (see step #2), you can get IDEA's source code. This step is documented [here](http://www.jetbrains.org/pages/viewpage.action?pageId=983225).
+
+# Create an IntelliJ IDEA SDK (with a few additions)
+
+First follow the [official instructions](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html) to create an IntelliJ IDEA SDK. Please note that this SDK does not contain the Android plugin and some of its dependencies (e.g. the Gradle plugin). If you need to access code from the Android plugin, you'll need to add these dependencies to the SDK¹:
+
+~~~~
+${IDEA_HOME}/plugins/android/lib/android-common.jar
+${IDEA_HOME}/plugins/android/lib/android-rt.jar
+${IDEA_HOME}/plugins/android/lib/android.jar
+${IDEA_HOME}/plugins/android/lib/androidAnnotations.jar
+${IDEA_HOME}/plugins/android/lib/layoutlib-api.jar
+${IDEA_HOME}/plugins/android/lib/sdk-tools.jar
+${IDEA_HOME}/plugins/android/lib/sdklib.jar
+${IDEA_HOME}/plugins/android/lib/common.jar
+${IDEA_HOME}/plugins/android/lib/builder-model-1.1.0-rc1.jar
+${IDEA_HOME}/plugins/junit/lib/idea-junit.jar
+${IDEA_HOME}/plugins/junit/lib/junit-rt.jar
+${IDEA_HOME}/plugins/properties/lib/properties.jar
+${IDEA_HOME}/plugins/gradle/lib/gradle.jar
+${IDEA_HOME}/plugins/Groovy/lib/Groovy.jar
+${IDEA_HOME}/plugins/Groovy/lib/groovy_rt.jar
+${IDEA_HOME}/lib/junit.jar
+${IDEA_HOME}/plugins/android/lib/resources_en.jar
+${IDEA_HOME}/plugins/android/lib/templates/activities
+${IDEA_HOME}/plugins/android/lib/guava-jdk5-17.0.jar
+${IDEA_HOME} is the path where IntelliJ IDEA is installed.
+~~~~
+
+¹ This was a trial-and-error exercise: I added jars from the Android plugin and its dependencies, until the code in SQLScout could compile and run.
