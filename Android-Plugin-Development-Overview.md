@@ -76,7 +76,7 @@ First follow the [official instructions](http://www.jetbrains.org/intellij/sdk/d
 
 # Create your plugin
 
-Just follow JetBrains' straightforward [documentation](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html). If you need to depend on the Android plugin, you'll need to add these lines to the plugin's plugin.xml file:
+Just follow JetBrains' straightforward [documentation](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html). If you need to depend on the Android plugin, you'll need to add these lines to the plugin's _plugin.xml_ file:
 
 ~~~~
   <depends>org.jetbrains.android</depends>
