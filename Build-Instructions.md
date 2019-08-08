@@ -1,6 +1,6 @@
 This page provides build instructions for the Magic Lantern Android Studio plugin, **studio-plugin**. Version 3.4.2 of the Android Studio is the platform we'll be targeting.
 
-These instructions are specifically tailored for version 3.4.2 of the Android Studio. A more general discussion about creating plugins for Android Studio can be found on the wiki, [Android Plugin Development Overview].
+These instructions are specifically tailored for version 3.4.2 of the Android Studio. A more general discussion about creating plugins for Android Studio can be found on the wiki, [[Android Plugin Development Overview]].
 
 Table of Contents
 =================
