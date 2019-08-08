@@ -2,7 +2,7 @@ Creating a plugin for [Android Studio](https://developer.android.com/studio) is 
 
 # Before Starting
 
-Please read the ["Getting Started"](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html) guide to get familiar with IDEA plugin development, then follow the steps below.
+Please read the ["Getting Started"](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html) guide to become familiar with IDEA plugin development. Then follow the steps below.
 
 # Get Android Studio's Source Code
 
