@@ -1,5 +1,12 @@
 Creating a plugin for [Android Studio](https://developer.android.com/studio) is pretty much the same as [creating a plugin](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html) for [IntelliJ IDEA](https://www.jetbrains.com/idea/), with a few additional steps that are documented here.
 
+Table of Contents
+=================
+
+- [Before starting](#before-starting)
+- [Get Android Studios source code](#get-android-studios-source-code)
+- [Determine the IDEA branch that Android Studio is using](#determine-the-idea-branch-that-android-studio-is-using)
+
 # Before starting
 
 Please read the ["Getting Started"](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started.html) guide to become familiar with IDEA plugin development. Then follow the steps below.
